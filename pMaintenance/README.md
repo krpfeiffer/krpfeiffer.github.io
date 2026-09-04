@@ -1,5 +1,7 @@
 
-![project logo](./assets/icon-128x128.png)
+<div align="center">
+  <img src="./assets/icon.svg" width="128" alt="project logo">
+</div>
 
 # pMaintenance
 
